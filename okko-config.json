@@ -1,0 +1,113 @@
+{
+  "config": {
+    "ver": "1",
+    "screenApiServerUrl": "https://ctx.playfamily.ru/screenapi",
+    "authenticatorApiServerUrl": "https://auth2.playfamily.ru",
+    "authenticatorApiServerUrlV2": "https://auth.okko.tv",
+    "apmApiServerUrl": "https://auth.playfamily.ru",
+    "sberElkApiServerUrl": "https://auth.okko.tv/swp/v1/api/elk",
+    "sberbankServerUrl": "https://sberbank.okko.tv",
+    "oAuthApiUrl": "https://auth.okko.tv/oauth-backend",
+    "webUrl": "https://okko.tv",
+    "webPortalUrl": "https://okko.tv",
+    "webPortalLinkTvUrl": "https://okko.tv/tv",
+    "webPortalShortUrl": "okko.tv",
+    "webPortalTosUrl": "okko.tv/terms",
+    "statKollectorUrl": "https://stat.playfamily.ru/kollector/post",
+    "statKollectorUrlV2": "https://stat.playfamily.ru/kollector/v2/external",
+    "kollectorUrl": "https://stat.okko.tv/kollector",
+    "kollectorSessionToken": "sessionToken",
+    "widevineLicenseUrl": "https://drm.playfamily.ru/widevine/cenc/getlicense",
+    "playreadyLicenseUrl": "https://drm.playfamily.ru/playready/rightsmanager.asmx",
+    "supportUltraHdWithDolby": "true",
+    "callCenterPhone": {
+      "ru": "8 800 700 55 33",
+      "kz": "8 800 200 55 33"
+    },
+    "callCenterEmail": "mail@okko.tv",
+    "disableDolbyManufacturers": "(Philips|PHILIPS|Amlogic)",
+    "disableDolbyModels": "(.*?)",
+    "preMediaSourceUrl": "https://cdp.playfamily.ru/data/storage28/trl/00000000-0000-0000-0000-000000000001.mp4",
+    "preTrailerSourceUrl": "https://cdp.playfamily.ru/data/storage28/trl/00000000-0000-0000-0001-000000000002.mp4",
+    "preSportSourceUrl":"https://cdp.playfamily.ru/data/storage28/trl/00000000-0000-0000-0002-000000000003.mp4",
+    "enableAtmosManufacturers": "(NVIDIA)",
+    "enableAtmosModels": "(SHIELDAndroidTV)",
+    "disableHdrManufacturers": "(Sony)",
+    "disableHdrModels": "(.*?)",
+    "userLoggerUrl": "https://log.playfamily.ru/logpost",
+    "staticImagesSourceUrl": "https://clients-static.okko.tv/android/images",
+    "checkPurchaseRetrySeconds": 3,
+    "checkPurchaseRetryTimes": 30,
+    "avod": {
+      "padId": "579434793",
+      "prerollBlockId": "579434837",
+      "midrollBlockId": "579434833",
+      "postrollBlockId": "579434835"
+    },
+    "cardPurchaseCheckRetrySeconds": 5,
+    "cardPurchaseCheckRetryTimes": 30,
+    "maxMultiProfiles" : 5,
+    "androidTermsGoogle": "https://config.tvgateway.ru/ru/tos/android_terms_google.html",
+    "marketingAgreementUrl": "https://config.tvgateway.ru/ru/tos/android_tv_mailing.html",
+    "sberIdAgreementUrl": "https://config.tvgateway.ru/ru/tos/android_sberid_oferta.html",
+    "sberIdAgreementSmartUrl": "https://config.tvgateway.ru/ru/tos/tv_sberid_oferta.html",
+    "sberPrimeAgreementUrl": "https://config.tvgateway.ru/ru/tos/android_tv_sberprime_offer.html",
+    "sberPrimeAgreementSmartUrl": "https://config.tvgateway.ru/ru/tos/tv_sberprime_offer.html",
+    "successCardRedirectUrl": "https://payments.playfamily.ru/payment/static/sberbank/tv/payment_success.html",
+    "errorCardRedirectUrl": "https://payments.playfamily.ru/payment/static/sberbank/tv/payment_error.html",
+    "sberbankNewAuthUrl": "https://auth.okko.tv/external-auth",
+    "imageProcessorApiServerUrl": "https://static.okko.tv/images/v2",
+    "imageProcessorApiServerUrlV2": "https://static.okko.tv/images/v4",
+	"sberDeviceModels": [
+      {
+        "manufacturer": "SaluteTV",
+        "model": "SaluteTV"
+      },
+      {
+        "manufacturer": "SaluteTV",
+        "model": "SaluteTV-CVTE"
+      },
+      {
+        "manufacturer": "SberDevices",
+        "model": "SberBox"
+      },
+      {
+        "manufacturer": "HiMedia",
+        "model": "SBDV-00006"
+      },
+      {
+        "manufacturer": "SberDevices",
+        "model": "SberBox Time"
+      },
+      {
+        "manufacturer": "SberDevices",
+        "model": "SberBox Top"
+      },
+      {
+        "manufacturer": "SEI Robotics",
+        "model": "SBDV-00005"
+      },
+      {
+        "manufacturer": "SEI Robotics",
+        "model": "00269"
+      },
+      {
+        "manufacturer": "shikun",
+        "model": "SK63S"
+      }
+    ],
+    "authenticatorEnabled": true,
+    "logApiServerUrl": "https://stat2.okko.tv",
+    "externalCatalogUrl": "https://androidtv.okkoapi.tv",
+    "elkQrCodeUrl": "https://clients-static.okko.tv/android/images/elk_qr_code.webp",
+	"refreshSidOnStartMillis": 82800000,
+    "liveUpdatesApiDomain": "https://sport-updates.okkoapi.tv",
+    "liveUpdatesApiPath": "v1/sport/live-events",
+    "authUrl": "https://auth.okko.tv",
+    "rekkoGatewayUrl": "https://ctx.playfamily.ru/rekko-gateway",
+    "clickstreamApiKey": "d1c1d3c9b2b54c34abd496d2d32c29988615008c020b87b3642456b357bc32bf",
+    "clickstreamUrl": "https://ext.clickstream.sberbank.ru/metrics/ecosystem/okko",
+    "telegraphWsHost": "ws.okko.tv",
+    "telegraphAuthHost": "auth.okko.tv"
+  }
+}
